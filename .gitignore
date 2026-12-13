@@ -10,3 +10,13 @@ CLDR/*
 env/*
 .idea
 lib
+*.txt
+*.iml
+*.xml
+*.js#
+static/layouts/fort_severn_rules
+static/layouts/james_bay_rules
+.idea/LanguageTools.iml
+.idea/misc.xml
+*.xml
+.idea/misc.xml

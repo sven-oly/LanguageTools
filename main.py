@@ -34,6 +34,7 @@ import cherokee
 import chochenyo
 import cree
 import ebera_catio
+import eastern_pwo
 import fulfulde
 import gurung
 import ho
@@ -88,6 +89,7 @@ language_info_dict['ff'] = fulfulde.langInfo()
 language_info_dict['gvr'] = gurung.langInfo()
 language_info_dict['hoc'] = ho.langInfo()
 language_info_dict['kht'] = khamti.langInfo()
+language_info_dict['kjp'] = eastern_pwo.langInfo()
 language_info_dict['kpe'] = kpelle.langInfo()
 language_info_dict['lep'] = lepcha.langInfo()
 language_info_dict['men'] = mendekikakui.langInfo()
@@ -190,7 +192,9 @@ LanguageList = [
     # ('Kihunde', 'hke'),
     # ('Comanche', 'com', 'Nʉmʉ Tekwapʉ'),
     # ('Kurmanji Yezidi', 'ku'),
-    ('Emberá Catío', 'cto')
+    ('Emberá Catío', 'cto'),
+    ('Eastern Pwo', 'kjp', 'ဖၠုံ, ဖၠုံယှိုဝ်'),
+
 ]
 
 

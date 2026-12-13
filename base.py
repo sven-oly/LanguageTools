@@ -51,6 +51,7 @@ class baseLangInfo:
         self.LanguageCode = ''
         self.Language = ''
         self.Language_native = ''
+        self.script_code = 'Latn',  # CHANGE!
         self.insert_text = ''
         self.diacritic_list = []
         self.base_consonant = ' '

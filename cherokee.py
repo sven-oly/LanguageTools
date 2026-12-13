@@ -56,41 +56,6 @@ unicode_font_list = [
 for f in all_cherokee_unicode_fonts:
     unicode_font_list.append(f)
 
-links = [
-    {'linkText': 'Keyboard',
-     'ref': '/langbase/chr/'
-    },
-    {'linkText': 'Phonetic table',
-     'ref': '/' + LanguageCode + '/phonetickb/'
-     },
-    {'linkText': 'Converter', 
-     'ref': '/convert/' + LanguageCode
-     },
-    {'linkText': 'Font conversion summary',
-     'ref': '/encodingRules/' + LanguageCode
-    },
-    {'linkText': 'Convert to Latin',
-     'ref': '/chr/convertToLatin/'
-    },
-    {'linkText': 'Resources',
-     'ref': '/downloads/' + LanguageCode
-    },
-    {'linkText': 'Unicode Cherokee',
-      'ref': 'http://unicode.org/charts/PDF/U13A0.pdf'
-    },
-    {'linkText': 'Unicode Supplement',
-     'ref': 'http://unicode.org/charts/PDF/UAB70.pdf'
-    },
-    {'linkText': "How to count in Cherokee",
-     'ref': 'https://www.languagesandnumbers.com/how-to-count-in-cherokee/en/chr/#numbers-in-full'
-    },
-    {'linkText': 'Calendar',
-     'ref': '/chr/calendar/'
-    },
-    {'linkText': 'Word search',
-     'ref': '/wordsearch/' + LanguageCode + '/'
-    },
-]
 
 
 class langInfo:
@@ -123,7 +88,42 @@ class langInfo:
        },
     ]
     self.lang_list = ['chr']
-    self.links = links
+    self.links = [
+        {'linkText': 'Keyboard',
+         'ref': '/langbase/chr/'
+         },
+        {'linkText': 'Phonetic table',
+         'ref': '/' + LanguageCode + '/phonetickb/'
+         },
+        {'linkText': 'Converter',
+         'ref': '/convert/' + LanguageCode
+         },
+        {'linkText': 'Font conversion summary',
+         'ref': '/encodingRules/' + LanguageCode
+         },
+        {'linkText': 'Convert to Latin',
+         'ref': '/chr/convertToLatin/'
+         },
+        {'linkText': 'Resources',
+         'ref': '/downloads/' + LanguageCode
+         },
+        {'linkText': 'Unicode Cherokee',
+         'ref': 'http://unicode.org/charts/PDF/U13A0.pdf'
+         },
+        {'linkText': 'Unicode Supplement',
+         'ref': 'http://unicode.org/charts/PDF/UAB70.pdf'
+         },
+        {'linkText': "How to count in Cherokee",
+         'ref': 'https://www.languagesandnumbers.com/how-to-count-in-cherokee/en/chr/#numbers-in-full'
+         },
+        {'linkText': 'Calendar',
+         'ref': '/chr/calendar/'
+         },
+        {'linkText': 'Word search',
+         'ref': '/wordsearch/' + LanguageCode + '/'
+         },
+    ]
+
 
     self.text_functions = 'js/chr.js'
 
@@ -176,163 +176,6 @@ class langInfo:
       "ᏅᏓᏕᏆ",
       "ᎥᏍᎩᏱ",
     ]
-
-
-# Shows keyboard for Cherokee
-# class CherokeeIndigenousHomeHandler(webapp2.RequestHandler):
-#     def get(self):
-
-#       kb_list = [
-#         {'shortName':  'chr',
-#          'longName': 'Cherokee Unicode'
-
-#         },
-#         {'shortName':  'chr_phone',
-#          'longName': 'Cherokee Phonetic'
-#         }
-#       ]
-#       template_values = {
-#         'language': Language,
-#         'font_list': unicode_font_list,
-#         'lang_list': None,
-#         'kb_list': kb_list,
-#         'links': links,
-#       }
-#       path = os.path.join(os.path.dirname(__file__), 'HTML/demo_general.html')
-#       self.response.out.write(template.render(path, template_values))
-
-
-# Transliterate Syllabary to Cherokee Latin
-# class CherokeeConvertToLatinHandler(webapp2.RequestHandler):
-#   def get(self):
-#     langInfo = self.app.config.get('langInfo')
-
-#     text = self.request.get('text', '')
-#     font = self.request.get('font', None)
-
-#     encoding_font_list = base.unicodeFontListToEncodingList(langInfo.unicode_font_list)
-#     print('ENCODING FONT LIST = %s' % encoding_font_list)
-#     template_values = {
-#       'allFonts': True,
-#       'converterName': 'chrLatinConverter',
-#       'font': font,
-#       'language': Language,
-#       'langTag': 'chr',
-#       'encodingList': encoding_font_list,
-#       'encoding': {
-#         'font_path':'/fonts/Cherokee/NotoSansCherokee-Regular.ttf',
-#         'font_name':'NotoSansCherokee',
-#         'display_name': 'Noto Sans Cherokee',
-#       },
-#       'isTransLit': False,
-#       'translit_kb_list': langInfo.kb_list,
-#       'unicodeFonts': unicode_font_list,
-#       'links': links,
-#       'oldChars': '',
-#       'oldInput': '',
-#       'text': text,
-#       'textStrings': '',
-#       'showTools': self.request.get('tools', None),
-#       'unicodeChars': langInfo.unicodeChars,
-#       'combiningChars': [],
-#     }
-#     path = os.path.join(os.path.dirname(__file__), 'HTML/translit_general.html')
-#     self.response.out.write(template.render(path, template_values))
-
-
-# # Presents UI for conversions from font encoding to Unicode.
-# class CherokeeConvertUIHandler(webapp2.RequestHandler):
-#     def get(self):
-
-#       # All old characters
-#       oldChars = (u'\u0001 !"\u0023\u0024%&\'()*+,-./' +
-#                   '0123456789:;<=>?@' +
-#                   'ABCDEFGHIJKLMNOPQRSTUVWXYZ[ \\ ]^_`' +
-#                   'abcdefghijklmnopqrstuvwxyz{|}~')
-#       text = self.request.get('text', oldChars)
-#       font = self.request.get('font')
-#       testStringList = [
-#           {'name': 'Test 1',  # Note: must escape the single quote.
-#            'string': u'\u0004\u0005\u0006\u0007\u0008\u0009' +
-#            '\u000a\u000b'},
-#       ]
-
-#       oldInput = u''
-#       for i in xrange(0x20, 0x3e):
-#         oldInput += chr(i)
-#       for i in xrange(0x40, 0x7f):
-#         oldInput += chr(i)
-#       oldInput += chr(0x000a)
-#       for i in xrange(0xf020, 0xf03e):
-#         oldInput += chr(i)
-#       for i in xrange(0xf040, 0xf07f):
-#         oldInput += chr(i)
-
-#       unicodeChars = ''
-#       unicodeCombiningChars = ''
-#       kb_list = [
-#         {'shortName':  'chr',
-#          'longName': 'Cherokee'
-#         },
-#         {'shortName':  'chr_phone',
-#          'longName': 'Cherokee Phonetic'
-#         }
-#       ]
-
-#       template_values = {
-#           'allFonts': True,
-#           'font': font,
-#           'language': Language,
-#           'langTag': 'chr',
-#           'encodingList': encoding_font_list,
-#           'encoding': {
-#               'font_path':'/fonts/Cherokee/CherokeeOLD.ttf',
-#               'font_name':'NotoSansCherokee',
-#               'display_name': 'Noto Sans Cherokee',
-#           },
-#           'kb_list': kb_list,
-#           'unicodeFonts': unicode_font_list,
-#           'links': links,
-#           'oldChars': oldChars,
-#           'oldInput': oldInput,
-#           'text': text,
-#           'textStrings': testStringList,
-#           'showTools': self.request.get('tools', None),
-#           'unicodeChars': unicodeChars,
-#           'combiningChars': unicodeCombiningChars,
-#       }
-#       path = os.path.join(os.path.dirname(__file__), 'HTML/translit_general.html')
-#       self.response.out.write(template.render(path, template_values))
-
-# # AJAX handler for Cherokee converter
-# class CherokeeConvertHandler(webapp2.RequestHandler):
-#     def get(self):
-#       # TODO: Get the text values
-#       # Call transliterator
-#       # Return JSON structure with values.
-
-#       transCcp = transliterate.Transliterate(
-#         transrule_ccp.TRANS_LIT_RULES,
-#         transrule_ccp.DESCRIPTION
-#       )
-
-#       outText = '\u11103\u11101\u11103'
-#       message = 'TBD'
-#       error = ''
-
-#       result = {
-#         'outText' : outText,
-#         'message' : message,
-#         'error': error,
-#         'language': Language,
-#         'langTag': 'chr',
-#         'showTools': self.request.get('tools', None),
-#         'summary' : transCcp.getSummary(),
-#       }
-#       self.response.out.write(json.dumps(result))
-
-
-
 
 langInstance = langInfo()
 
