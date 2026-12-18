@@ -21,27 +21,30 @@ class langInfo:
         self.baseHexUTF16 = ''
         self.lang_list = ['kjp']
         self.kb_list = [
-            {'shortName': 'kjp_leke_pua',
+            {'shortName': 'kjp_leke_plone_new',
              'fontFamily': 'Leke-UniRef',
-             'longName': 'Eastern Pwo Leke (PUA)',
+             'longName': 'Leke Plone New',
              'instructions':
-                 'Private Use Area: pre-Unicode'
+                 'Unicode proposal'
              },
-            {'shortName': 'kjp_plone_ware',
-             'fontFamily': 'PloneWareSharMla-1MxL',
-             'longName': 'Plone Ware Shar Mla',
+            {'shortName': 'kjp_leke_plone_original',
+             'fontFamily': 'Leke-UniRef',
+             'longName': 'Leke Plone original',
              'instructions':
-                 'ASCII encoding: pre-Unicode. Designed by Chicken Scratch Script',
+                 'Unicode proposal'
              },
         ]
         self.text_functions = ''
         self.links = [
+            {'linkText': 'Converter',
+             'ref': '/convert/' + self.LanguageCode
+             },
+            {'linkText': 'Font conversion summary',
+             'ref': '/encodingRules/' + self.LanguageCode
+             },
             {
                 'linkText': 'Resources',
                 'ref': '/downloads/' + self.LanguageCode
-             },
-            {'linkText': 'Keyboard conversions',
-             'ref': '/kbtransforms/%s' % self.LanguageCode,
              },
             {
                 'linkText': 'Wikipedia page',
@@ -53,35 +56,24 @@ class langInfo:
             },
             {
                 'linkText': 'Leke Unicode proposal',
-                'ref': 'https://www.unicode.org/wg2/docs/n4438.pdf',
+                'ref': 'https://www.unicode.org/L2/L2026/26129-leke-proposal.pdf',
             },
         ]
         self.text_file_list = []
         self.unicode_font_list = [
-            {
+                {
                 'family': 'Leke-UniRef',
                 'longName': 'Leke UniRef2P7',
                 'source': '/fonts/eastern_pwo/LEKE-UniRef2P7.ttf',
-           },
-            {
-                'family': 'PloneWareSharMla',
-                'longName': 'Plone Ware Shar Mla',
-                'source': '/fonts/eastern_pwo/PloneWareSharMla-1Mxl.ttf',
             },
         ]
 
         self.encoding_font_list =[
             {
-                'font_path': '/fonts/eastern_pwo/LEKE-UniRef2P7.ttf',
-                'font_name': 'Leke-UniRef',
-                'display_name': 'Leke UniRef2P7',
+                'font_path': '/fonts/eastern_pwo/PloneWareSharMla-1MxL.ttf',
+                'font_name': 'Plone Ware Shar Mla-1MxL',
+                'display_name': 'Plone Ware Shar Mla-1MxL',
             },
-            {
-                'font_path': '/fonts/eastern_pwo/PloneWareSharMla-1Mxl.ttf',
-                'font_name': 'PloneWareSharMla-1MxL',
-                'display_name': 'Plone Ware Shar Mla',
-                'source': 'link: https://www.fontspace.com/plone-ware-shar-mla-font-f21708',
-            }
         ]
         self.unicode_database = ''
         self.test_chars = ''

@@ -11,25 +11,27 @@
 // limitations under the License.
 
 // Implements Eastern Pwo keyboard based on Leke script PUA font
-// TODO: Private Use area for pre-Unicode Leke font
+// TODO: Provisional use of Unicode U+11b90... for pre-Unicode Leke font
 
-var KJP_LEKE_PUA_LAYOUT = {
-  'id': 'kjp_leke_pua',
+var KJP_LEKE_PLONE_ORIGINAL_LAYOUT = {
+  'id': 'kjp_leke_plone_original',
   'title': "Eastern Pwo Leke",
   'mappings': {
     '': {
       '': '`{{\uD806\uDFB1}}{{\uD806\uDFB2}}{{\uD806\uDFB3}}{{\uD806\uDFB4}}{{\uD806\uDFB5}}{{\uD806\uDFB6}}{{\uD806\uDFB7}}{{\uD806\uDFB8}}{{\uD806\uDFB9}}{{\uD806\uDFB0}}-=' +
-          '\u1006\u1010\u1014\u1019\u1021\u101a' +
-          '\u101b\u101E\u1005\u101F{\\' +
-          '\u1037\u1036\u1062\u102e\u102d\u1032\u1015\u1063\u1064\u1062\u1038\u1012' +
-          '\u1004\u1011\u1001\u1018\u1003\u1016\u102c,./'
+          '{{\uD806\uDF86}}{{\uD806\uDF96}}{{\uD806\uDFa0}}{{\uD806\uDFa4}}{{\uD806\uDFad}}{{\uD806\uDF8a}}' +
+            '{{\uD806\uDF80}}{{\uD806\uDF91}}{{\uD806\uDF90}}{{\uD806\uDF92}}[]\\' +
+          '{{\uD806\uDFa4}}{{\uD806\uDF89}}{{\uD806\uDF98}}{{\uD806\uDFa8}}{{\uD806\uDF9c}}' +
+            '{{\uD806\uDF9e}}{{\uD806\uDF83}}{{\uD806\uDF81}}{{\uD806\uDF8f}}{{\uD806\uDF9f}}\'' +
+          '{{\uD806\uDF8b}}{{\uD806\uDF87}}{{??}}{{\uD806\uDFa7}}{{\uD806\uDF97}}{{\uD806\uDF88}}{{??}}{{__}}{{=...}}/'
     },
     's, sc': {
       '': '~!@#$%^&*()_+' +
-          '\u25CC\u00A3\u20AC\u0E3F' +
-          'TY\u1000\u101c\u101D\u1061\u1027}|' +
-          '{{\uD806\uDF95}}\u103e\u103b\u1060\u103dH\u102f\u1030\u102b:"' +
-          '\u1007XCVB\u100aM<>?' + '\u200b'
+          '{{??}}{{\uD806\uDF9f}}{{\uD806\uDFa1}}{{\uD806\uDF8c}}{{\uD806\uDFae}}=' +
+            '{{\uD806\uDF82}}|{{\uD806\uDFab}}{{\uD806\uDF93}}{}\'' +
+          '{{\uD806\uDF95}}{{\uD806\uDF85}}{{\uD806\uDFac}}{{\uD806\uDFa7}}{{\uD806\uDFa6}}{{\uD806\uDF9d}}' +
+            '{{\uD806\uDFa5}}{{\uD806\uDF94}}{{\uD806\uDFaa}}:"' +
+          '{{\uD806\uDFa9}}{{\uD806\uDF9e}}(){{??}}{{\uD806\uDFba}}{{\uD806\uDF8d}}<>?' + '\u200b'
     },
     'c': {
       '': '`1234567890-=' +
@@ -92,5 +94,5 @@ var KJP_LEKE_PUA_LAYOUT = {
 };
 
 // Load the layout and inform the keyboard to switch layout if necessary.
-google.elements.keyboard.loadme(KJP_LEKE_PUA_LAYOUT);
-kjp_leke_pua = KJP_LEKE_PUA_LAYOUT;
+google.elements.keyboard.loadme(KJP_LEKE_PLONE_ORIGINAL_LAYOUT);
+kjp_leke_plone_original = KJP_LEKE_PLONE_ORIGINAL_LAYOUT;
