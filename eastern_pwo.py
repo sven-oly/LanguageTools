@@ -23,7 +23,7 @@ class langInfo:
         self.kb_list = [
             {'shortName': 'kjp_leke_plone_new',
              'fontFamily': 'Leke-UniRef',
-             'longName': 'Leke Plone New',
+             'longName': 'Leke Plone V3.0',
              'instructions':
                  'Unicode proposal'
              },

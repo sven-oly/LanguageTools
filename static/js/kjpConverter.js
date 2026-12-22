@@ -33,7 +33,7 @@ langConverter.one2oneMap = private_use_map_combined = {
     '\u004f': ['\uD806\uDFab', '\u004f', 'ႊ'],
 
     '\u0050': ['\uD806\uDF93', '\u0050', 'ၾ'],
-    '\u0051': ['{{??}}', '\u0051', 'ႅ'],
+    '\u0051': ['\uD806\uDF86', '{{??}}', 'ႅ'],
     '\u0052': ['\uD806\uDF8e', '\u0052', 'ရ'],
     '\u0053': ['\uD806\uDF85', '\u0053', 'ႀ'],
     '\u0054': ['\uD806\uDFae', '\u0054', 'ရ'],
@@ -46,7 +46,7 @@ langConverter.one2oneMap = private_use_map_combined = {
 
     '\u0061': ['\uD806\uDFa4', '\u0061', 'ၢ'],
     '\u0062': ['\uD806\uDF97', '\u0062', 'ပ'],
-    '\u0063': ['\uD806\uDFb3', '\u0063', 'င'],
+    '\u0063': ['\uD806\uDFa3', '\u0063', 'င'],
     '\u0064': ['\uD806\uDF98', '\u0064', 'တ'],
     '\u0065': ['\uD806\uDFa0', '\u0065', 'ေ'],
     '\u0066': ['\uD806\uDFa8', '\u0066', 'ႂ'],
@@ -72,7 +72,7 @@ langConverter.one2oneMap = private_use_map_combined = {
     '\u0079': ['\uD806\uDF8a'],
     '\u007a': ['\uD806\uDF8b'],
 
-    '\u00e6': ['\u2026'],
+    '\u00e6': ['\u2E30\u2E30\u2E30'],
 
 }
 
