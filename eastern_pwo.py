@@ -21,7 +21,13 @@ class langInfo:
         self.baseHexUTF16 = ''
         self.lang_list = ['kjp']
         self.kb_list = [
-            {'shortName': 'kjp_leke_plone_new',
+            {'shortName': 'kjp_leke_plone_2',
+             'fontFamily': 'Leke-UniRef',
+             'longName': 'Leke Plone 2',
+             'instructions':
+                 'Unicode proposal'
+             },
+            {'shortName': 'kjp_leke_plone_v3',
              'fontFamily': 'Leke-UniRef',
              'longName': 'Leke Plone V3.0',
              'instructions':

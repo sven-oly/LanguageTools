@@ -13,8 +13,8 @@
 // Implements Eastern Pwo keyboard based on Leke script PUA font
 // TODO: Provisional use of Unicode U+11b90... for pre-Unicode Leke font
 
-var KJP_LEKE_PLONE_NEW_LAYOUT = {
-  'id': 'kjp_leke_plone_new',
+var KJP_LEKE_PLONE_V3_LAYOUT = {
+  'id': 'kjp_leke_plone_v3',
   'title': "Leke Plone V3.0",
   'mappings': {
     '': {
@@ -96,5 +96,5 @@ var KJP_LEKE_PLONE_NEW_LAYOUT = {
 };
 
 // Load the layout and inform the keyboard to switch layout if necessary.
-google.elements.keyboard.loadme(KJP_LEKE_PLONE_NEW_LAYOUT);
-kjp_leke_plone_new = KJP_LEKE_PLONE_NEW_LAYOUT;
+google.elements.keyboard.loadme(KJP_LEKE_PLONE_V3_LAYOUT);
+kjp_leke_plone_v3 = KJP_LEKE_PLONE_V3_LAYOUT;
