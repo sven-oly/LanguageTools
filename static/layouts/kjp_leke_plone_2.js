@@ -19,19 +19,20 @@ var KJP_LEKE_PLONE_2_LAYOUT = {
   'mappings': {
     '': {
       '': '`{{\uD806\uDFB1}}{{\uD806\uDFB2}}{{\uD806\uDFB3}}{{\uD806\uDFB4}}{{\uD806\uDFB5}}{{\uD806\uDFB6}}{{\uD806\uDFB7}}{{\uD806\uDFB8}}{{\uD806\uDFB9}}{{\uD806\uDFB0}}-=' +
-          '{{\uD806\uDF86}}{{\uD806\uDF96}}{{\uD806\uDFa0}}{{\uD806\uDFa4}}{{\uD806\uDFad}}{{\uD806\uDF8a}}' +
-            '{{\uD806\uDF80}}{{\uD806\uDF91}}{{\uD806\uDF90}}{{\uD806\uDF92}}[]\\' +
-          '{{\uD806\uDFa4}}{{\uD806\uDF89}}{{\uD806\uDF98}}{{\uD806\uDFa8}}{{\uD806\uDF9c}}' +
-            '{{\uD806\uDF9e}}{{\uD806\uDF83}}{{\uD806\uDF81}}{{\uD806\uDF8f}}{{\uD806\uDF9f}}\'' +
-          '{{\uD806\uDF8b}}{{\uD806\uDF87}}{{??}}{{\uD806\uDFa7}}{{\uD806\uDF97}}{{\uD806\uDF88}}{{??}}{{__}}{{=...}}/'
+          '{{\uD806\udf98}}{{\uD806\udf86}}{{\uD806\udf85}}{{\uD806\udf83}}{{\uD806\udf96}}{{\uD806\udf8A}}' +
+            '{{\uD806\udf80}}{{\uD806\udf91}}{{\uD806\udf90}}{{\uD806\udf92}}{{}}{{\uD806\udfba}}\\' +
+          '{{\uD806\udfA4}}{{\uD806\udfA1}}{{\uD806\udfA0}}{{\uD806\udfA8}}{{\uD806\udf9C}}{{\uD806\udf9E}}' +
+            '{{\uD806\udfAD}}{{\uD806\udfA2}}{{\uD806\udf9F}}-\u201c' +
+          '{{\uD806\udf8B}}{{\uD806\udf87}}{{\uD806\udf8E}}{{\uD806\udf8F}}{{\uD806\udf97}}{{\uD806\udf88}}{{\uD806\udf8C}}-=/'
     },
     's, sc': {
-      '': '~!@#$%^&*()_+' +
-          '{{??}}{{\uD806\uDF9f}}{{\uD806\uDFa1}}{{\uD806\uDF8c}}{{\uD806\uDFae}}=' +
-            '{{\uD806\uDF82}}|{{\uD806\uDFab}}{{\uD806\uDF93}}{}\'' +
-          '{{\uD806\uDF95}}{{\uD806\uDF85}}{{\uD806\uDFac}}{{\uD806\uDFa7}}{{\uD806\uDFa6}}{{\uD806\uDF9d}}' +
-            '{{\uD806\uDFa5}}{{\uD806\uDF94}}{{\uD806\uDFaa}}:"' +
-          '{{\uD806\uDFa9}}{{\uD806\uDF9e}}(){{??}}{{\uD806\uDFba}}{{\uD806\uDF8d}}<>?' + '\u200b'
+      '': '~!@#$%^&*()\u00D7+' +
+          '{{⸰⸰⸰}}{{\uD806\udf93}}{{\uD806\udf89}}{{\uD806\udf84}}{{\uD806\udf81}}{{\uD806\udf8D}}{{\uD806\udf82}}' +
+            '{{\uD806\udf94}}{{\uD806\udf95}}{{\uD806\udfAE}}{}|' +
+          '{{\uD806\udfA9}}{{\uD806\udfAA}}{{\uD806\udfAB}}{{\uD806\udfA7}}{{\uD806\udfA6}}{{\uD806\udf9D}}' +
+            '{{\uD806\udfAC}}{{\uD806\udfA3}}{{\uD806\udfA5}}=\u201d' +
+          '{{S||\uD806\udfA3 \uD806\udf9E||\uD806\udfA3\uD806\udf9E}}{{S||\uD806\udfA9  \uD806\udf9e||\uD806\udfA9\uD806\udf9e}}' +
+            '{{}}{{}}{{}}{{}}{{}},.?'
     },
     'c': {
       '': '`1234567890-=' +
